@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bills — NestEgg · November 2026</title>
+<meta name="description" content="The Alvarez family's November 2026 bills: 8 recurring bills totalling $2,442 — 6 paid, gym and streaming still due.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="bills.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Dashboard</a>
+    <a href="income.html">Income</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="goals.html">Goals</a>
+    <a class="active" href="bills.html">Bills</a>
+    <a href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>Bills — November 2026</h1>
+  <p class="lede">Eight recurring bills this month. Mark one paid when the money leaves the account — or undo it if you tapped too soon. Today is Wednesday, November 25.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <h2>November calendar</h2>
+    <p style="font-size:14px;color:var(--muted);margin:0 0 12px">Bills land on their due day. Gold outline marks today, Nov 25.</p>
+    <div class="calendar" id="calendar"></div>
+  </section>
+
+  <section class="card">
+    <h2>All bills</h2>
+    <div id="bill-list"></div>
+  </section>
+
+  <section class="card">
+    <h2>Add a bill</h2>
+    <form class="inline" id="add-bill">
+      <label>Bill name
+        <input type="text" id="bill-name" required maxlength="60" placeholder="e.g. Water" style="width:220px">
+      </label>
+      <label>Amount ($)
+        <input type="number" id="bill-amount" required min="1" max="100000" step="0.01" placeholder="48" style="width:110px">
+      </label>
+      <label>Due day of month
+        <input type="number" id="bill-day" required min="1" max="30" step="1" value="15" style="width:90px">
+      </label>
+      <button type="submit">Add bill</button>
+    </form>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device.</p>
+</footer>
+</body>
+</html>

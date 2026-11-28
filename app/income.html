@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income — NestEgg · November 2026</title>
+<meta name="description" content="The Alvarez family's November 2026 income: four sources totalling $8,358, with a six-month income chart.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="income.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Dashboard</a>
+    <a class="active" href="income.html">Income</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="goals.html">Goals</a>
+    <a href="bills.html">Bills</a>
+    <a href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>Income — November 2026</h1>
+  <p class="lede">Two salaries carry the month; Maya's freelance illustration and a little savings interest round it out. Add a source below and the totals everywhere update at once.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid-2">
+    <section class="card">
+      <h2>Where it comes from</h2>
+      <div id="sources"></div>
+    </section>
+    <section class="card">
+      <h2>Add an income source</h2>
+      <form class="inline" id="add-income">
+        <label>Source name
+          <input type="text" id="inc-name" required maxlength="60" placeholder="e.g. Weekend tutoring" style="width:220px">
+        </label>
+        <label>Amount per month ($)
+          <input type="number" id="inc-amount" required min="1" max="100000" step="1" placeholder="250" style="width:120px">
+        </label>
+        <button type="submit">Add income</button>
+      </form>
+      <p style="font-size:14px;color:var(--muted)">Income you add is saved in this browser and counts toward the dashboard total immediately. Remove a source any time with the button beside it.</p>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Six months of income</h2>
+    <div id="income-chart"></div>
+    <p style="font-size:14px;color:var(--muted)">November is on track with the last six months — the family's income has stayed between $7,980 and $8,358 since June.</p>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device.</p>
+</footer>
+</body>
+</html>

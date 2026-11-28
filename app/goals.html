@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goals — NestEgg · November 2026</title>
+<meta name="description" content="The Alvarez family's four savings goals: $9,180 saved toward a $26,400 total — emergency fund, Bali holiday, a new car and college.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="goals.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Dashboard</a>
+    <a href="income.html">Income</a>
+    <a href="expenses.html">Expenses</a>
+    <a class="active" href="goals.html">Goals</a>
+    <a href="bills.html">Bills</a>
+    <a href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>Savings goals</h1>
+  <p class="lede">Four things the family is saving for. Add money to a goal when payday lands, start a new goal, or remove one that no longer fits.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div id="goal-list" class="stack"></div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Start a new goal</h2>
+    <form class="inline" id="add-goal">
+      <label>Goal name
+        <input type="text" id="goal-name" required maxlength="60" placeholder="e.g. New bikes for the kids" style="width:230px">
+      </label>
+      <label>Target amount ($)
+        <input type="number" id="goal-target" required min="1" max="1000000" step="1" placeholder="600" style="width:120px">
+      </label>
+      <label>Why this goal?
+        <input type="text" id="goal-note" maxlength="120" placeholder="A sentence to keep you going" style="width:260px">
+      </label>
+      <button type="submit">Create goal</button>
+    </form>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device.</p>
+</footer>
+</body>
+</html>

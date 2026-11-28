@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports — NestEgg · November 2026</title>
+<meta name="description" content="Six months of Alvarez family income vs. spending, savings rates by month, and five insights computed from the family's own figures.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="reports.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Dashboard</a>
+    <a href="income.html">Income</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="goals.html">Goals</a>
+    <a class="active" href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>Reports — June to November 2026</h1>
+  <p class="lede">Six months of the family's money, side by side. November's figures are live — they move when you add or delete a transaction.</p>
+
+  <section class="card">
+    <h2>Income vs. spending by month</h2>
+    <div id="monthly-chart"></div>
+  </section>
+
+  <div class="grid-2">
+    <section class="card">
+      <h2>Month by month</h2>
+      <div id="month-table"></div>
+    </section>
+    <section class="card">
+      <h2>November spending by category</h2>
+      <div class="donut-wrap">
+        <div id="donut"></div>
+        <ul class="legend" id="legend"></ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Five things the numbers say</h2>
+    <div id="insights"></div>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device.</p>
+</footer>
+</body>
+</html>

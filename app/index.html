@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — The Alvarez family budget · November 2026</title>
+<meta name="description" content="NestEgg keeps the Alvarez family's November 2026 budget in one place: income, spending, bills, goals and reports.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="dashboard.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a class="active" href="index.html">Dashboard</a>
+    <a href="income.html">Income</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="goals.html">Goals</a>
+    <a href="bills.html">Bills</a>
+    <a href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>November at a glance</h1>
+  <p class="lede">Twenty-five days in, the Alvarez family has spent $4,182 of $8,358 earned — and every dollar is accounted for below. Two categories ran over budget this month; the site says so plainly.</p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid-2">
+    <section class="card">
+      <h2>Where the money went</h2>
+      <div class="donut-wrap">
+        <div id="donut"></div>
+        <ul class="legend" id="legend"></ul>
+      </div>
+      <p style="margin:12px 0 0;font-size:14px;color:var(--muted)">Housing is the rent, paid on the 1st. Groceries ran $134 over budget — the Thanksgiving shop is the reason; see <a href="reports.html">Reports</a> for the full story.</p>
+    </section>
+    <section class="card">
+      <h2>Budget vs. spent</h2>
+      <div id="topbars"></div>
+      <p style="margin:10px 0 0"><a href="expenses.html">See all 9 categories &rarr;</a></p>
+    </section>
+  </div>
+
+  <div class="grid-2" style="margin-top:18px">
+    <section class="card">
+      <h2>Recent spending</h2>
+      <div id="recent"></div>
+      <p style="margin:10px 0 0"><a href="expenses.html">All 25 transactions &rarr;</a></p>
+    </section>
+    <section class="card">
+      <h2>Savings goals</h2>
+      <div id="goals"></div>
+      <p style="margin:10px 0 0"><a href="goals.html">Add money to a goal &rarr;</a></p>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Bills still to pay</h2>
+    <div id="bills"></div>
+    <p style="margin:10px 0 0"><a href="bills.html">November bill calendar &rarr;</a></p>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device. <a href="#" id="reset-link">Reset demo data</a></p>
+</footer>
+</body>
+</html>

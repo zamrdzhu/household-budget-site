@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenses — NestEgg · November 2026</title>
+<meta name="description" content="Every Alvarez family expense in November 2026: $4,182 across 9 categories, with spent-vs-budget bars and an add-expense form.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="expenses.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="egg">N</span><span>NestEgg<small>Household budget</small></span></a>
+    <div class="household"><strong>The Alvarez family</strong>November 2026 · Maya &amp; Daniel, Sofia (12) &amp; Leo (9)</div>
+  </div>
+  <nav class="main" aria-label="Main">
+    <a href="index.html">Dashboard</a>
+    <a href="income.html">Income</a>
+    <a class="active" href="expenses.html">Expenses</a>
+    <a href="goals.html">Goals</a>
+    <a href="bills.html">Bills</a>
+    <a href="reports.html">Reports</a>
+  </nav>
+</header>
+<main>
+  <h1>Expenses — November 2026</h1>
+  <p class="lede">Every dollar the family spent, Nov 1–25. Filter by category, add a new expense, or delete one — the budget bars and the dashboard update together.</p>
+
+  <div class="callout coral" id="over-callout"></div>
+
+  <section class="card">
+    <h2>Spent vs. budget — all 9 categories</h2>
+    <div id="budget-bars"></div>
+    <p style="font-size:14px;color:var(--muted);margin:10px 0 0">Budget total <strong>$4,630</strong> · spent so far <strong id="spent-total"></strong> · <span id="budget-left"></span></p>
+  </section>
+
+  <section class="card">
+    <h2>Add an expense</h2>
+    <form class="inline" id="add-expense">
+      <label>What was it?
+        <input type="text" id="exp-name" required maxlength="60" placeholder="e.g. Groceries — FreshMart" style="width:230px">
+      </label>
+      <label>Category
+        <select id="exp-category"></select>
+      </label>
+      <label>Amount ($)
+        <input type="number" id="exp-amount" required min="1" max="100000" step="0.01" placeholder="45.50" style="width:110px">
+      </label>
+      <label>Date
+        <input type="date" id="exp-date" value="2026-11-25" min="2026-11-01" max="2026-11-30">
+      </label>
+      <button type="submit">Add expense</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>All transactions</h2>
+    <label style="font-size:14px;font-weight:600">Filter by category:
+      <select id="filter-category" style="margin-left:6px"></select>
+    </label>
+    <div id="txn-list" style="margin-top:8px"></div>
+  </section>
+</main>
+<footer class="site">
+  <p>NestEgg is a demo budget for the Alvarez family, November 2026. Figures are stored in your browser only — nothing leaves this device.</p>
+</footer>
+</body>
+</html>
